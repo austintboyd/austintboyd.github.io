@@ -14,7 +14,7 @@ date: March 6, 2022
 
 ## Peer Reviewed Articles
 
-**Boyd, A. T.**, Rocconi, L. M., & Morrow, J. A. (2024). Construct Validation and Measurement Invariance of the Parasocial Relationships in Social Media Survey. *PLoS ONE, 19*(3). <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0300356" rel="nofollow">Available online at PLOS One</a> or <a href="/assets/docs/Construct validation and measurement invariance of the Parasocial Relationships in Social Media Survey.pdf" rel="nofollow">Click here for download</a>
+**Boyd, A. T.**, Rocconi, L. M., & Morrow, J. A. (2024). Construct Validation and Measurement Invariance of the Parasocial Relationships in Social Media Survey. *PLoS ONE, 19*(3). <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0300356" rel="nofollow">Available online at PLoS One</a> or <a href="/assets/docs/Construct validation and measurement invariance of the Parasocial Relationships in Social Media Survey.pdf" rel="nofollow">Click here for download</a>
 
 **Boyd, A. T.**, Morrow, J. A., & Rocconi, L. M. (2022). Development and Validation of the Parasocial Relationship in Social Media Survey. *The Journal of Social Media in Society, 11*(2), 192-208. No longer available online. <a href="/assets/docs/Development and Validation of the Parasocial Relationship in Social Media Survey.pdf" rel="nofollow">Click Here for download</a>
 
