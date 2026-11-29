@@ -4,7 +4,7 @@ title: "Presentations"
 permalink: /presentations/
 header:
     overlay_image: /assets/images/header3.jpg
-    caption: "Photo by [Tim Wallace](https://www.instagram.com/insolentprodigy/)"
+    caption: "Photo by Austin Boyd"
 author_profile: true
 classes: wide
 date: March 6, 2022
@@ -12,6 +12,8 @@ date: March 6, 2022
 ---
 
 ## Professional Presentations
+**Boyd, A. T.** (2026, September). The Impact of Vocational Skills Programs on Hospital Outcomes for Patients with Intellectual and Developmental Disabilities. Live conference presentation at the 2026 Western Psychiatric State Hospital Association (WPSHA) Conference, September 1-3, Roanoke, West Virginia. 
+
 **Boyd, A. T.** (2022, August) Assessing Robustness of Invariant Comparisons in Binary and Polytomous Rasch Models. Live symposium presentation at the 2022 American Psychological Association Conference, August 4-6, Minneapolis, MN.
 
 Narvaiz, S. & **Boyd, A. T.** (2021, October) Welcoming New Graduate Students During COVID: Assessing Virtual Orientations. Live presentation at the 2021 Assessment Institute Virtual Conference, October 24-27, Online.
@@ -62,3 +64,6 @@ Cassata, J. C., Neall, M. T., Carey, N. L., & **Boyd A. T.** (2017, August) Prof
 **Boyd, A. T.** (2020, February) Logic Model and measurement consultation. Presentation for the clients of the Evaluation of the Human-Animal Bond in Tennessee’s RUFF Reading Program.
 
 Butler, B. M. & **Boyd, A. T.** (2019, February) Logic Model and measurement consultation. Presentation for the clients of the Evaluation for Arrowmont School of Arts and Crafts MACP Grant.
+
+**Boyd, A. T.** (2019, May). Assessing the Effectiveness of an Organizational Network Analysis of the Prince William County Public School System. Presentation for Prince William County Public School's Research, Assessment, and Data Services office.
+
