@@ -24,7 +24,7 @@ Boyd, A. T., Morrow, J. A., & Rocconi, L. M. (2022). Development and Validation 
 
 Boyd, A. T., Rocconi, L. M., & Morrow, J. A. (2024). Construct Validation and Measurement Invariance of the Parasocial Relationships in Social Media Survey. *PLoS ONE, 19*(3).
 
-**3.	How is the PRISIM survey scored?**
+**3.	How is the PRISM survey scored?**
 
 Responses to each item of the scale receive a score from 0 to 5 (NA = 0, Strongly Disagree = 1, Disagree = 2, Neither Agree Nor Disagree = 3, Agree = 4, and Strongly Disagree = 5). Participants then receive a composite score (all items summed together) or subscale score (items within the factor summed together) for each of the 4 factors. Ranges for the composite and subscores are in the table below.
 
