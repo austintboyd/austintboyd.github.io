@@ -5,24 +5,24 @@ title: The PRISM Survey
 author_profile: true
 header:
     overlay_image: /assets/images/header3.jpg
-    caption: "Photo by [Tim Wallace](https://www.instagram.com/insolentprodigy/)"
+    caption: "Photo by Austin Boyd"
 classes: wide
 date: March 6, 2022
 ---
 
 ## PRISM Survey FAQ
 
-**1.	Can anyone use the PRISM Survey?**
+**1.	Where can I access the survey and publications about it?**
+
+The PRISIM survey was published in The Journal of Social Media in Society, however as of November 2026, this journal has been shut down. However, you can download a pdf of that article <a href="assets/docs/Development and Validation of the Parasocial Relationship in Social Media Survey.pdf" rel="nofollow">right here from my website</a>. The original article includes all of the items and the scale for the survey as well as initial validation conducted. A follow up article with additional information on the validity of the survey was also published in <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0300356" rel="nofollow">PLoS ONE</a>. Both articles are open source (free to view and use) as long as they are cited appropriately. Additionally, you can download a word doc copy of the survey <a href="/assets/docs/Survey Shareable.docx" rel="nofollow">by clicking HERE</a>. Both articles have been coted over 80 times as of November 2026, so for additional validation information and to see how it has been used in the literature, check the citations on Google Scholar.
+
+**2.	Can anyone use the PRISM Survey?**
 
 Absolutely! Just make sure you are properly citing the survey in any presentations, publications, or other manuscripts that are created as a result of the survey:
 
 Boyd, A. T., Morrow, J. A., & Rocconi, L. M. (2022). Development and Validation of the Parasocial Relationship in Social Media Survey. *The Journal of Social Media in Society, 11*(2), 192-208.
 
 Boyd, A. T., Rocconi, L. M., & Morrow, J. A. (2024). Construct Validation and Measurement Invariance of the Parasocial Relationships in Social Media Survey. *PLoS ONE, 19*(3).
-
-**2.	Where can I get a copy of the PRISM survey?**
-
-The PRISIM survey is published in <a href="https://www.thejsms.org/index.php/JSMS/article/view/1085" rel="nofollow">The Journal of Social Media in Society</a>, which includes all of the items and the scale for the survey, and additional information on the validity of the survey was also published in <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0300356" rel="nofollow">PLoS ONE</a>, both of which are open source (free to view and use). Additionally, you can download a copy of the survey by clicking <a href="/assets/docs/Survey Shareable.docx" rel="nofollow">HERE</a>.
 
 **3.	How is the PRISIM survey scored?**
 
@@ -39,3 +39,7 @@ Responses to each item of the scale receive a score from 0 to 5 (NA = 0, Strongl
 **4.	How was the PRISM Survey administered?**
 
 The PRISM was administered electronically using an online an online survey platform (such as QuestionPro, Qualtrics, or SurveyMonkey). Participants were asked to provide the name of an online social media celebrity, or influencer, which they followed, and survey logic was used to automatically insert the name they provided anywhere [NAME] is written in the survey items.
+
+**5.	Do I need to contact you for permission to use the survey?**
+
+No, you are more than welcome to use it without reaching out, so long as you cite the publications in your work. However, you are more than welcome to reach out if you have questions! My email is austinboydphd@gmail.com. I am more than happy to answer questions, see final publications that use the survey, and even talk about potential collaborations.
