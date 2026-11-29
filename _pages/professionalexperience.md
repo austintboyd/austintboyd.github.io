@@ -1,40 +1,56 @@
 ---
 layout: single
-permalink: /previousexperience/
-title: Previous Experience
+permalink: /professionalexperience/
+title: Professional Experience
 author_profile: true
 header:
     overlay_image: /assets/images/header3.jpg
-    caption: "Photo by [Tim Wallace](https://www.instagram.com/insolentprodigy/)"
+    caption: "Photo by Austin Boyd"
 classes: wide
 date: March 6, 2022
 ---
 
+## Research and Evaluation Consultant (February 2026 - Present) 
+*University of Tennessee* \| Remote
+-	Serve as an external research consultant for the Synergy Evaluation Institute, providing subject matter expertise in research design, program evaluation, and statistical methodology
+-	Develop and review evaluation reports, literature reviews, data visualizations, and evaluation tools supporting state-funded education initiatives
+    -	Part time (Approximately 5-10 hours per week)
+
+## Research Investigator (November 2025 - Present) 
+*Washington State Department of Social and Health Services* \| Remote
+-	Lead applied research and evaluation initiatives examining hospital outcomes, applying advanced statistical methods including interrupted time series, controlled interrupted time series, and negative binomial generalized linear mixed models; translate findings into technical reports and executive presentations that inform clinical and operational decision-making
+-	Designed automated R pipelines to integrate, clean, and calculate quarterly metrics reported to the Behavioral Health and Habilitation Administration; re-established reporting of metrics after more than a year without reporting and reduced reporting workload by 30+ hours
+-	Develop R-based data infrastructure to integrate patient identifiers across disparate hospital databases, enabling linkage of data for research, evaluation, and quality improvement while identifying previously undetected data-quality issues
+-	Lead the transition from Tableau to Power BI by rebuilding and enhancing dashboards used across nearly all hospital departments, improving data accessibility and automating previously manual processes for importing incompatible data formats and managing time-based updates
+-	Lead a multi-hospital study examining the impact of vocational skills programs on outcomes for patients with intellectual and developmental disabilities, applying negative binomial GLMMs
+-	Provide methodological and data expertise across hospital and agency governance structures, serving on executive leadership, quality, safety, compliance, data governance, and strategic planning committees; chair the hospital's Data & Insights Community of Practice
+-	Identified limitations in organizational visual-accessibility standards affecting individuals with color vision deficiency; developed evidence-based policy recommendations and lead organizational training to address the gap
+    -	Full time (40 hours per week)
+
 ## Adjunct Professor (August 2023 - Present) 
 *University of Tennessee* \| Remote
--	Design and deliver comprehensive course materials and assignments for online, asynchronous graduate-level introductory and advanced statistics courses servicing 16-32 students per semester
--	Actively contribute as a dissertation committee member, guiding graduate students in their final year of the Evaluation, Statistics, and Methodology program to successfully complete their research projects and defend their dissertations
--	Author peer reviewed articles and blog posts on current statistics and research topics, to date 5
+-	Teach graduate-level applied statistics courses, covering hypothesis testing, correlation, ANOVA and multivariate methods, and multiple/logistic regression using R and SPSS
+-	Redesigned established statistics courses for online asynchronous delivery, developing instructional materials, statistical walkthroughs, datasets, assignments, and examinations 
+-	Serve on dissertation committees for graduate students, advising on research design and statistical methodology and participating in comprehensive examinations, dissertation review, and defenses
     -	Part time (Approximately 5-10 hours per week)
 
 ## Data Analyst (May 2022 - May 2025) 
 *American Reading Company* \| Remote
--	Aided in obtaining data sharing agreements with school systems across the U.S., successfully partnering with 39 districts across 19 states
--	Enhanced data accessibility and supported informed decision-making for the company's sales team, external stakeholders, and corporate leadership through validity, efficacy, and linking studies
--	Partnered with the Vice President of Research and Evaluation and cross-functional teams to ensure the accuracy and integrity of data and its interpretation for successful RFP submissions
--	Co-authored white papers on company products, enhancing their reputation as reliable measures of student progress across the nation
--	Conducted data cleaning and advanced statistical analyses using R and SPSS, presenting findings to company executives and board members at quarterly meetings to inform strategic decisions
+-	Led statistical analysis and interpretation for the company's first quantitative research program evaluating the validity and efficacy of the Independent Reading Level Assessment, producing 9 research white papers
+-	Conducted concurrent and predictive validity analyses and linked assessment scores with state ELA assessments using data from 39 school districts across 19 states
+-	Generated research evidence that strengthened RFP responses, contributed to winning new contracts and expansion into 2 additional states, and supported retention of existing customers
+-	Presented product validity, efficacy, and customer outcome findings to company executives and board members, translating complex statistical results into actionable business insights
     -	Full time (40 hours per week)
 
 ## Founder and Statistics and Evaluation Consultant (September 2020 - September 2021) 
 *Self Employed* \| Remote
--	Established a consulting LLC (Boyd and Associates International, LLC) and secured a 12-month contract with Motorola Solutions, Inc., specializing in data analysis and visualization for their federal government contracts
--	Created Tableau dashboards that delivered actionable insights, enabling leadership and sales to identify, pursue, and secure new government contract opportunities, resulting in 14% sales growth
+-	Served as sole analyst and consultant for a 12-month Motorola Solutions engagement supporting federal government sales, analyzing federal contract awards from 2014–2020 across Motorola and competitors to identify agency-level funding patterns and untapped market opportunities
+-	Built Tableau dashboards from the ground up, enabling sales leadership and account managers to identify high-value government agencies and competitive opportunities; analytics informed federal sales strategy contributing to 14% growth in the department's federal government business
     -	Part time (Approximately 10 hours per week)
 
 ## Evaluation and Statistics Intern (January 2020 - August 2020) 
 *University of Tennessee* \| Knoxville, Tennessee and Remote
--	Lead a five-person evaluation team conducting a needs assessment to determine the need for a master’s degree in evaluation, resulting in the full implementation of the program in Fall 2024
+-	Led a five-person evaluation team conducting the needs assessment that supported implementation of a new Evaluation Methodology concentration within the University of Tennessee's Master of Education program
 -	Co-authored a comprehensive 177-page introductory guide on using R, covering topics such as data manipulation, statistical analysis, and visualization techniques
 -	Developed and delivered an interactive professional development training on R programming and data visualization techniques to a group of 25 doctoral students
 -	Designed and facilitated logic model workshops for of the College of Veterinary Medicine’s RUFF Reading program’s staff, focusing on identifying program goals, inputs, outputs, and outcomes, resulting in improved overall performance
@@ -56,7 +72,7 @@ date: March 6, 2022
 
 ## Graduate Research Assistant (August 2018 - July 2022) 
 *University of Tennessee* \| Knoxville, Tennessee and Remote
--	Lead an evaluation of the Graduate School’s first online New Student Orientation in response to the COVID-19 pandemic, and provided improvement recommendations which were implemented in all online new student orientations since 2021
+-	Led an evaluation of the University of Tennessee's first online New Graduate Student Orientation during COVID-19, analyzing survey data from approximately 1,200 students; recommendations informed continued online delivery and topic-based orientation modules
 -	Served as lead and co-author for 17 conference presentations on a variety of evaluation, statistics, and methodology topics
 -	Served as lead author for peer reviewed article on reformatting data for social network analysis
 -	Co-authored and presented a peer reviewed paper analyzing law schools’ national ranking in relationship to student engagement as part of grant funded project through AcessLex
