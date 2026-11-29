@@ -4,7 +4,7 @@ title: "Professional Service"
 permalink: /professionalservice/
 header:
     overlay_image: /assets/images/header3.jpg
-    caption: "Photo by [Tim Wallace](https://www.instagram.com/insolentprodigy/)"
+    caption: "Photo by Austin Boyd"
 author_profile: true
 classes: wide
 date: February 8, 2022
@@ -17,7 +17,7 @@ date: February 8, 2022
 
 **President** (May 2020 - May 2021)
     
-*Served as the Graduate Student Senate President for the graduate and professional student body*
+*Elected to serve as the Graduate Student Senate President for the graduate and professional student body*
     
 Committee Membership as President
 
@@ -50,10 +50,11 @@ Committee Membership as President
 
 *Served as a conference submission reviewer for the Association for Assessment of Learning in Higher Education 2020 conference*
 
-### Journal Article Reviewer
+### Journal Article Reviewer (March 2025 - Present)
 
-*Serve as an expert reviewer for the journal of Studies in Communication Sciences (SComS)*
-*Serve as an expert reviewer for the International Journal of Adolescence and Youth*
+*Serve as an expert reviewer for the journal Current Psychology (Began July 2026)*
+*Serve as an expert reviewer for the journal of Studies in Communication Sciences (SComS) (Began March 2025)*
+*Serve as an expert reviewer for the International Journal of Adolescence and Youth (Began March 2025)*
 
 ## Community Service
 ### Relay For Life (August 2007 - August 2016)
