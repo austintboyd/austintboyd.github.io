@@ -4,8 +4,8 @@ main:
   #   url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
   - title: "Home"
     url: "/"
-  - title: "Previous Experience"
-    url: /previousexperience/
+  - title: "Professional Experience"
+    url: /professionalexperience/
   - title: "Publications"
     url: /publications/
   - title: "Presentations"
